@@ -1,0 +1,19 @@
+{
+  "name": "agent-order-api-challenge",
+  "version": "1.0.0",
+  "description": "订单创建 API 加固挑战 - AI Agent 对比实验用 demo",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest tests/orders.test.js",
+    "test:judge": "jest tests/judge.test.js",
+    "diff:stat": "git diff --stat"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  }
+}
